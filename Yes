@@ -1,0 +1,19 @@
+[1mdiff --git a/report.yml b/report.yml[m
+[1mindex aabd1f1..d5c17ed 100644[m
+[1m--- a/report.yml[m
+[1m+++ b/report.yml[m
+[36m@@ -4,9 +4,8 @@[m [mcity: New York[m
+ is_student: true[m
+ grade:[m
+   - subject: Math[m
+[31m-    grade: B[m
+[32m+[m[32m    grade: C[m
+   - subject: English[m
+[31m-    grade: B[m
+[32m+[m[32m    grade: C[m
+   - subject: Science[m
+[31m-    grade: B[m
+[31m-    [m
+\ No newline at end of file[m
+[32m+[m[32m    grade: C[m
+\ No newline at end of file[m
